@@ -1,3 +1,5 @@
+import { textos } from "./textos";
+
 /** Troca o gato do topo (a cor da página acompanha, via CSS) e pausa as animações. */
 export function iniciarGatos(): void {
   const raiz = document.documentElement;
@@ -12,14 +14,14 @@ export function iniciarGatos(): void {
     botao.addEventListener("click", () => {
       raiz.dataset.gato = botao.dataset.escolher;
       nome.textContent = botao.title;
-      palco.setAttribute("aria-label", `${botao.title}, gato em pixel art, caminhando`);
+      palco.setAttribute("aria-label", textos.gato(botao.title));
       botoes.forEach((b) => b.setAttribute("aria-pressed", String(b === botao)));
     });
   });
 
   const pausar = (parado: boolean) => {
     raiz.classList.toggle("pausado", parado);
-    pausa.textContent = parado ? "Retomar animações" : "Pausar animações";
+    pausa.textContent = parado ? textos.retomar : textos.pausar;
   };
   pausa.addEventListener("click", () => pausar(!raiz.classList.contains("pausado")));
 

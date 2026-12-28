@@ -1,3 +1,5 @@
+import { textos } from "./textos";
+
 function criarBotao(texto: string, aoClicar: () => void, classe = ""): HTMLButtonElement {
   const botao = document.createElement("button");
   botao.type = "button";
@@ -20,7 +22,7 @@ export function iniciarPlayer(player: HTMLElement): void {
   const lista = document.createElement("div");
   lista.className = "lista";
   lista.setAttribute("role", "group");
-  lista.setAttribute("aria-label", "Episódios do case");
+  lista.setAttribute("aria-label", textos.episodios);
 
   const itens = episodios.map((episodio, i) => {
     const botao = criarBotao("", () => mostrar(i));
@@ -36,11 +38,11 @@ export function iniciarPlayer(player: HTMLElement): void {
     return botao;
   });
 
-  const recolher = criarBotao("Recolher playlist", () => {
+  const recolher = criarBotao(textos.recolher, () => {
     lista.hidden = !lista.hidden;
     player.classList.toggle("recolhido", lista.hidden);
     recolher.setAttribute("aria-expanded", String(!lista.hidden));
-    recolher.textContent = lista.hidden ? "Abrir playlist" : "Recolher playlist";
+    recolher.textContent = lista.hidden ? textos.abrir : textos.recolher;
   });
   recolher.setAttribute("aria-expanded", "true");
   const proximo = criarBotao("", () => mostrar((atual + 1) % episodios.length), "proximo");
@@ -52,8 +54,8 @@ export function iniciarPlayer(player: HTMLElement): void {
     atual = i;
     episodios.forEach((e, n) => (e.hidden = n !== i));
     itens.forEach((b, n) => (n === i ? b.setAttribute("aria-current", "true") : b.removeAttribute("aria-current")));
-    proximo.textContent = i === episodios.length - 1 ? "Rever do início" : "Próximo episódio";
-    if (avisar) aviso.textContent = `Episódio ${i + 1} de ${episodios.length}: ${episodios[i]?.dataset.nome ?? ""}`;
+    proximo.textContent = i === episodios.length - 1 ? textos.rever : textos.proximo;
+    if (avisar) aviso.textContent = textos.aviso(i + 1, episodios.length, episodios[i]?.dataset.nome ?? "");
   }
 
   player.append(lista, controles);
