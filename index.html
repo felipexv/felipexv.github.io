@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt-BR" data-gato="anna">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Felipe Xavier, front-end e design</title>
+    <meta name="description" content="Portfólio de Felipe Xavier: front-end com formação em design pela UnB e olho treinado em pixel art. Em Brasília.">
+    <meta property="og:title" content="Felipe Xavier, front-end e design">
+    <meta property="og:description" content="Eu desenho a interface. Depois eu programo.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <script type="module" crossorigin src="./assets/index-CbXMchFY.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DuGvMiUS.css">
+  </head>
+  <body>
+    <a class="pular" href="#trabalhos">Pular para os trabalhos</a>
+
+    <header class="cabecalho faixa">
+      <a class="marca" href="#topo">Felipe Xavier</a>
+      <nav aria-label="Principal">
+        <a href="#trabalhos">Trabalhos</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="topo" class="topo faixa">
+        <h1>Eu desenho a interface. Depois eu programo.</h1>
+        <div class="apresentacao">
+          <div class="resumo">
+            <p>Front-end com formação em design pela UnB e olho treinado em pixel art. Em Brasília, disponível para tempo integral e freelance.</p>
+            <a class="botao-pixel" href="#trabalhos">Ver trabalhos</a>
+            <div class="gatos" role="group" aria-label="Escolher o gato" hidden>
+              <p aria-live="polite"><b data-nome-gato>Anna</b> passando</p>
+              <button type="button" data-escolher="anna" aria-label="Anna" title="Anna" aria-pressed="true"></button>
+              <button type="button" data-escolher="jojo" aria-label="Jojo" title="Jojo" aria-pressed="false"></button>
+              <button type="button" data-escolher="king" aria-label="King" title="King" aria-pressed="false"></button>
+              <button type="button" data-escolher="mel" aria-label="Mel" title="Mel" aria-pressed="false"></button>
+              <button type="button" data-escolher="mininu" aria-label="Mininu" title="Mininu" aria-pressed="false"></button>
+              <button type="button" data-escolher="morrito" aria-label="Morrito" title="Morrito" aria-pressed="false"></button>
+              <button type="button" data-escolher="nina" aria-label="Nina" title="Nina" aria-pressed="false"></button>
+              <button type="button" class="pausa" data-pausa>Pausar animações</button>
+            </div>
+          </div>
+          <div class="palco"><div class="sprite gato" role="img" aria-label="Anna, gato em pixel art, caminhando"></div></div>
+        </div>
+      </section>
+
+      <div class="papel">
+        <section id="trabalhos" class="faixa" aria-labelledby="t-imp">
+          <h2 id="t-imp" class="menor">Estudar para concurso como quem maratona série</h2>
+          <p class="abre">Plataforma de vídeo sob demanda da IMP Concursos, escola preparatória de Brasília. Fiz a pesquisa, a interface e o front-end, entre 2018 e 2019.</p>
+          <p class="acoes"><a href="https://github.com/felipexv/imp-player">Ver o código do player</a> <a href="https://www.behance.net/gallery/153297419/IMP-E-Learning-Video-on-Demand-platform">Ver o projeto no Behance</a></p>
+          <div class="player" data-player>
+          <article class="episodio" data-nome="O problema" data-sub="Cliques demais">
+            <div class="tela"><img src="./img/imp-1.svg" alt="Janelas abertas umas sobre as outras até chegar ao vídeo" width="640" height="400"><div class="progresso"><span style="width: 25%"></span></div></div>
+            <div class="texto"><h3>Cliques demais até chegar à aula</h3><p>Quem estuda para concurso passa horas por dia em videoaulas. As plataformas comuns pediam muitos cliques até o vídeo e tinham recursos que ninguém usava. Para a escola, publicar um curso levava mais de uma semana.</p></div>
+          </article>
+          <article class="episodio" data-nome="A ideia" data-sub="E se fosse uma série?">
+            <div class="tela"><img src="./img/imp-2.webp" alt="Quadro branco do projeto: disciplina vira série, módulo vira temporada, aula vira episódio, com esboços das telas" width="1280" height="800" loading="lazy"><div class="progresso"><span style="width: 50%"></span></div></div>
+            <div class="texto"><h3>E se a matéria fosse uma série?</h3><p>Cada módulo virou uma temporada e cada aula, um episódio. O modo escuro descansa a vista em longas horas de estudo, e a playlist lateral recolhe para dar espaço ao vídeo.</p></div>
+          </article>
+          <article class="episodio" data-nome="O teste" data-sub="Um MVP com alunos">
+            <div class="tela"><img src="./img/imp-3.webp" alt="Duas telas do MVP no celular: lista de disciplinas e videoaula com os módulos" width="1280" height="800" loading="lazy"><div class="progresso"><span style="width: 75%"></span></div></div>
+            <div class="texto"><h3>Primeiro o MVP, com alunos de verdade</h3><p>Montei um curso em HTML5, alimentado por um arquivo JSON e hospedado no Moodle que a escola já usava. Um aviso do Hotjar na própria interface recolheu a opinião dos alunos, que aprovaram a ideia.</p></div>
+          </article>
+          <article class="episodio" data-nome="O resultado" data-sub="Do banco de dados à tela">
+            <div class="tela"><img src="./img/imp-4.webp" alt="Plataforma final: videoaula no centro e, ao lado, disciplinas em cartões que lembram capas de filme" width="1280" height="800" loading="lazy"><div class="progresso"><span style="width: 100%"></span></div></div>
+            <div class="texto"><h3>Cursos que se montam sozinhos</h3><p>A versão final, em Angular, lê o banco de dados da equipe pedagógica e monta cada curso sem mexer em código ou design. Em 2022 ela continuava em uso, com o desenho principal intacto.</p></div>
+          </article>
+          </div>
+          <div class="prototipo">
+            <h3>Navegue pelo protótipo</h3>
+            <p>Fiz este protótipo no Figma, para validação e testes da interface. Clique nas aulas e nos menus para experimentar.</p>
+            <div class="moldura-figma">
+              <div class="recorte"><iframe title="Protótipo navegável da plataforma da IMP, no Figma" src="https://embed.figma.com/proto/f2YPvtVmQKoKXeXbC455hS/IMP-Project?node-id=123-2805&amp;starting-point-node-id=108%3A21482&amp;embed-host=share&amp;scaling=contain&amp;content-scaling=fixed&amp;hide-ui=1" loading="lazy" allowfullscreen></iframe></div>
+            </div>
+            <p class="acoes"><a href="https://www.figma.com/proto/f2YPvtVmQKoKXeXbC455hS/IMP-Project?node-id=123-2805&amp;starting-point-node-id=108%3A21482">Abrir o protótipo em tela cheia no Figma</a></p>
+          </div>
+        </section>
+
+        <section id="sites" class="faixa" aria-labelledby="t-sites">
+          <h2 id="t-sites">Outros sites</h2>
+          <p class="abre">Cursos online e sites que desenhei, programei ou fiz do começo ao fim.</p>
+          <ul class="sites grandes">
+          <li class="site lima">
+            <div class="moldura"><img src="./img/educere.webp" alt="Tela do curso: duas pessoas se cumprimentam, com botão de áudio" width="1160" height="619" loading="lazy"></div>
+            <h3>Instituto Educere</h3>
+            <p>Curso de português para estrangeiros, feito para a escola Linguagest, de Portugal. Design instrucional, interface e código em HTML5, com atenção a celular e acessibilidade.</p>
+            <p class="acoes"><a href="https://felipexv.github.io/projeto_educere/index.html">Abrir a demo<span class="so-leitor">: Instituto Educere</span></a> <a href="https://github.com/felipexv/projeto_educere">Ver o código<span class="so-leitor">: Instituto Educere</span></a></p>
+          </li>
+          <li class="site laranja">
+            <div class="moldura"><img src="./img/fiocruz.webp" alt="Tela de aula da Fiocruz com texto de boas-vindas e foto do castelo" width="1160" height="599" loading="lazy"></div>
+            <h3>Aulas online da Fiocruz</h3>
+            <p>Modelo de aula em slides, com grade de seis colunas, avisos com ícones e uma barra de progresso clicável.</p>
+            <p class="acoes"><a href="https://felipexv.github.io/fiocruz_aulas/index.html">Abrir a demo<span class="so-leitor">: Aulas online da Fiocruz</span></a> <a href="https://github.com/felipexv/fiocruz_aulas">Ver o código<span class="so-leitor">: Aulas online da Fiocruz</span></a></p>
+          </li>
+          </ul>
+          <ul class="sites">
+          <li class="site ">
+            <div class="moldura"><img src="./img/cenografia.webp" alt="Sala ilustrada com TV antiga, telefone e porta-retratos" width="640" height="480" loading="lazy"></div>
+            <h3>Estúdio de cenografia</h3>
+            <p>Uma sala em que cada objeto abre uma parte do site. Projeto não lançado.</p>
+            <p class="acoes"><a href="https://www.behance.net/gallery/7513843/Scene-Design-Studio-Website">Ver no Behance<span class="so-leitor">: Estúdio de cenografia</span></a></p>
+          </li>
+          <li class="site ">
+            <div class="moldura"><img src="./img/ricardo-maia.webp" alt="Página inicial com modelo e azulejos cinza assimétricos" width="640" height="456" loading="lazy"></div>
+            <h3>Ricardo Maia</h3>
+            <p>Programação de um site de cabelo e maquiagem, com galerias editáveis e mapa.</p>
+            <p class="acoes"><a href="https://www.behance.net/gallery/7511645/Ricardo-Maia-Hair-And-Makeup-Website">Ver no Behance<span class="so-leitor">: Ricardo Maia</span></a></p>
+          </li>
+          <li class="site ">
+            <div class="moldura"><img src="./img/quinta.webp" alt="Página inicial amarela com desenho urbano" width="640" height="456" loading="lazy"></div>
+            <h3>Quinta Arquitetura</h3>
+            <p>Programação e edição de imagens para um estúdio de arquitetura e urbanismo.</p>
+            <p class="acoes"><a href="https://www.behance.net/gallery/7551109/Architecture-and-Urbanism-Studio-Website">Ver no Behance<span class="so-leitor">: Quinta Arquitetura</span></a></p>
+          </li>
+          <li class="site ">
+            <div class="moldura"><img src="./img/escritorio.webp" alt="Página de projeto com foto aérea de um prédio comercial" width="640" height="411" loading="lazy"></div>
+            <h3>Escritório de arquitetura</h3>
+            <p>Design, HTML e CSS de um site minimalista, focado em galerias. Projeto não lançado.</p>
+            <p class="acoes"><a href="https://www.behance.net/gallery/7513299/Arquitect-Office-Website">Ver no Behance<span class="so-leitor">: Escritório de arquitetura</span></a></p>
+          </li>
+          </ul>
+        </section>
+
+        <section id="pixel-art" class="faixa" aria-labelledby="t-pixel">
+          <h2 id="t-pixel">Pixel art</h2>
+          <p class="abre">Personagens, itens e animações feitos para jogos e marcas de vários países.</p>
+          <ul class="galeria">
+            <li class="quadro noite grande" style="--w:96;--x:0;--y:0;--l:96"><img src="./img/serpente.png" alt="Serpente emplumada enrolada entre nuvens, à noite" width="96" height="96" loading="lazy"></li>
+            <li class="quadro roxo" style="--w:80;--x:0;--y:0;--l:80"><span class="sprite guerreiro" role="img" aria-label="Guerreiro de armadura escura com espada, animado"></span></li>
+            <li class="quadro laranja" style="--w:200;--x:-3.2;--y:1.3;--l:191.4"><img src="./img/raposa.png" alt="Personagem raposa de cabelo verde, com florete e cachimbo" width="200" height="200" loading="lazy"></li>
+            <li class="quadro lima" style="--w:180;--x:21.6;--y:17.6;--l:135.7"><img src="./img/mago.png" alt="Mago encapuzado com cajado dourado" width="180" height="180" loading="lazy"></li>
+            <li class="quadro pessego" style="--w:200;--x:0.1;--y:33.6;--l:165.9"><img src="./img/lutador.png" alt="Lutador de faixa amarela e roupa roxa" width="200" height="200" loading="lazy"></li>
+            <li class="quadro noite" style="--w:96;--x:0;--y:0;--l:96"><img src="./img/guru.png" alt="Retrato de um guru azul com luzes neon" width="96" height="96" loading="lazy"></li>
+            <li class="quadro laranja" style="--w:96;--x:-1;--y:0;--l:96"><img src="./img/corredora.png" alt="Retrato de uma corredora de cabelo preso" width="96" height="96" loading="lazy"></li>
+            <li class="quadro lima" style="--w:96;--x:0;--y:0;--l:96"><img src="./img/vilao.png" alt="Retrato de um vilão com chifres e tentáculos" width="96" height="96" loading="lazy"></li>
+            <li class="quadro roxo" style="--w:80;--x:4.8;--y:1.8;--l:75.4"><img src="./img/cozinheira.png" alt="Cozinheira de avental servindo um prato" width="80" height="80" loading="lazy"></li>
+          </ul>
+          <ul class="tira cavaleiro" aria-label="Cavaleiro de capa vermelha, animações">
+            <li class="quadro " style="--w:64;--x:4;--y:4;--l:52"><span class="sprite cav-parado" role="img" aria-label="Cavaleiro parado"></span></li>
+            <li class="quadro " style="--w:64;--x:4;--y:4;--l:52"><span class="sprite cav-andando" role="img" aria-label="Cavaleiro andando"></span></li>
+            <li class="quadro " style="--w:64;--x:4;--y:4;--l:52"><span class="sprite cav-ataque" role="img" aria-label="Cavaleiro atacando"></span></li>
+            <li class="quadro " style="--w:64;--x:4;--y:4;--l:52"><span class="sprite cav-defesa" role="img" aria-label="Cavaleiro se defendendo"></span></li>
+            <li class="quadro " style="--w:64;--x:4;--y:4;--l:52"><span class="sprite cav-esquiva" role="img" aria-label="Cavaleiro esquivando"></span></li>
+          </ul>
+          <ul class="tira itens" aria-label="Itens em estilo neon">
+            <li class="quadro " style="--w:96;--x:8.5;--y:7.5;--l:80"><img src="./img/kettlebell.png" alt="Kettlebell" width="96" height="96" loading="lazy"></li>
+            <li class="quadro " style="--w:96;--x:8.5;--y:9;--l:80"><img src="./img/corda.png" alt="Corda de pular" width="96" height="96" loading="lazy"></li>
+            <li class="quadro " style="--w:96;--x:5.5;--y:7.5;--l:80"><img src="./img/luvas.png" alt="Luvas de boxe" width="96" height="96" loading="lazy"></li>
+            <li class="quadro " style="--w:96;--x:8;--y:4;--l:80"><img src="./img/barra.png" alt="Barra" width="96" height="96" loading="lazy"></li>
+            <li class="quadro " style="--w:96;--x:8;--y:8;--l:80"><img src="./img/halteres.png" alt="Halteres" width="96" height="96" loading="lazy"></li>
+            <li class="quadro " style="--w:96;--x:7.5;--y:9.5;--l:80"><img src="./img/tapete.png" alt="Tapete de yoga" width="96" height="96" loading="lazy"></li>
+            <li class="quadro " style="--w:96;--x:8.5;--y:12;--l:80"><img src="./img/oculos.png" alt="Óculos" width="96" height="96" loading="lazy"></li>
+            <li class="quadro " style="--w:96;--x:10.5;--y:8.5;--l:80"><img src="./img/garrafa.png" alt="Garrafa de água" width="96" height="96" loading="lazy"></li>
+            <li class="quadro " style="--w:96;--x:8;--y:8;--l:80"><img src="./img/sacola.png" alt="Sacola de compras" width="96" height="96" loading="lazy"></li>
+            <li class="quadro " style="--w:96;--x:4.5;--y:5.5;--l:80"><img src="./img/megafone.png" alt="Megafone" width="96" height="96" loading="lazy"></li>
+          </ul>
+        </section>
+
+        <section id="avaliacoes" class="faixa avaliacoes" aria-labelledby="t-nota">
+          <div>
+            <p class="nota" aria-hidden="true">5,0</p>
+            <h2 id="t-nota"><span class="so-leitor">5,0: </span>Nota média em 25 avaliações no Fiverr</h2>
+            <a href="https://www.fiverr.com/felipexv">Ver o perfil no Fiverr</a>
+          </div>
+          <div class="citacoes">
+            <figure><blockquote lang="en">“Looks perfect! The art is amazing and animation is very fluid”</blockquote><figcaption>earningy, Reino Unido</figcaption></figure>
+            <figure><blockquote lang="en">“The quality is top notch and this animator clearly knows his stuff”</blockquote><figcaption>mikevalderrama, Estados Unidos</figcaption></figure>
+            <figure><blockquote lang="en">“A crisp animation using the features of my character to make it unique.”</blockquote><figcaption>redzergling, Estados Unidos</figcaption></figure>
+          </div>
+        </section>
+      </div>
+
+      <section id="trajetoria" class="escuro" aria-labelledby="t-traj">
+        <div class="faixa trajetoria">
+          <h2 id="t-traj">Trajetória</h2>
+          <div>
+            <ol>
+              <li><span class="data">2019 até hoje</span><div><h3>Ilustração e pixel art</h3><p>Personagens, cenários e animações para jogos</p></div></li>
+              <li><span class="data">2018 a 2019</span><div><h3>Front-end, IMP Concursos Online</h3><p>Design e código da plataforma de vídeo</p></div></li>
+              <li><span class="data">2017 a 2018</span><div><h3>Design instrucional, Fiocruz</h3><p>Cursos a distância</p></div></li>
+              <li><span class="data">2015 a 2016</span><div><h3>Design instrucional, IESB</h3><p>Design e código de aulas online</p></div></li>
+              <li><span class="data">2013 a 2014</span><div><h3>Design, CPAI/UnB</h3><p>Interface tátil com câmeras e telas</p></div></li>
+              <li><span class="data">2010</span><div><h3>Desenho Industrial, UnB</h3><p>Bacharelado em Programação Visual</p></div></li>
+            </ol>
+            <dl>
+              <div><dt>Código</dt><dd>HTML, CSS, JavaScript, TypeScript, Angular e C#</dd></div>
+              <div><dt>Design</dt><dd>Prototipação, testes com Hotjar e pacote Adobe</dd></div>
+              <div><dt>Idiomas</dt><dd>Inglês avançado e japonês básico</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contato" class="faixa contato">
+      <h2>Vamos trabalhar juntos?</h2>
+      <nav aria-label="Contato">
+        <a href="mailto:felipexv@gmail.com">felipexv@gmail.com</a>
+        <a href="https://www.linkedin.com/in/felipexv/">LinkedIn</a>
+        <a href="https://github.com/felipexv">GitHub</a>
+        <a href="https://www.behance.net/felipexv">Behance</a>
+      </nav>
+    </footer>
+  </body>
+</html>
